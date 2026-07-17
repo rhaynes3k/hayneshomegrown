@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Cucumber</title><desc id="desc">Decorative illustration representing Cucumber</desc>
+<rect width="800" height="600" rx="40" fill="#e5f0de"/>
+<circle cx="650" cy="110" r="72" fill="#f5d56c" opacity=".85"/>
+<path d="M0 430 C170 360 300 470 470 405 C610 350 700 405 800 365 V600 H0 Z" fill="#c7dbbe"/>
+<path d="M0 495 C180 450 350 535 520 470 C650 420 740 465 800 445 V600 H0 Z" fill="#9ec08d"/>
+<rect x="270" y="350" width="260" height="150" rx="28" fill="#b96f45"/>
+<path d="M295 370 H505 L475 530 H325 Z" fill="#c9794d"/>
+<path d="M400 365 C390 275 335 248 300 220" stroke="#4d8654" stroke-width="24" fill="none" stroke-linecap="round"/>
+<path d="M400 365 C415 270 470 245 515 220" stroke="#4d8654" stroke-width="24" fill="none" stroke-linecap="round"/>
+<ellipse cx="320" cy="235" rx="70" ry="38" fill="#5e9d63" transform="rotate(24 320 235)"/>
+<ellipse cx="495" cy="235" rx="70" ry="38" fill="#68a86c" transform="rotate(-24 495 235)"/>
+<circle cx="400" cy="215" r="90" fill="#74a84a" opacity=".15"/>
+<text x="400" y="255" text-anchor="middle" font-size="120">🥒</text>
+<rect x="210" y="520" width="380" height="54" rx="27" fill="#ffffff" opacity=".9"/>
+<text x="400" y="556" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#17372b">Cucumber</text>
+</svg>
